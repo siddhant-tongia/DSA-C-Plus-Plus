@@ -80,6 +80,8 @@ This file records the revision progress of previously completed DSA problems.
 | 24 Oct 2026 | 10-Recursion_Basics | recursive_binary_search | 🟢 Green | No | Recursive divide-and-conquer logic and search space reduction retained and verified effortlessly. |
 | 14 Dec 2026 | 10-Recursion_Basics | print_all_subsets | 🟡 Yellow | Yes | Found it challenging to structure the recursive include/exclude backtracking calls independently; reviewed and re-coded for practice. |
 | 14 Dec 2026 | 10-Recursion_Basics | subsets | 🟢 Green | No | Found the Subsets II logic straightforward to recall immediately after reviewing the Print All Subsets pattern. |
+| 15 Dec 2026 | 11-Advanced-Backtracking-Techniques | combination_sum | 🟡 Yellow | Yes | Took extra time to devise the solution and dry-run the recursive include/exclude transitions, but successfully solved and re-coded it. |
+| 15 Dec 2026 | 11-Advanced-Backtracking-Techniques | n_queen_problem | 🟡 Yellow | Yes | Required extra time to thoroughly understand the row/column/diagonal safety checks and backtracking flow, then successfully re-coded the solution. |
 
 ## Topic Progress
 
@@ -95,7 +97,7 @@ This file records the revision progress of previously completed DSA problems.
 | [08-Maths_For_DSA](./08-Maths_For_DSA) | 7 | 0 | 0 | 0 | 0 | 0 | ⚪ Not Started |
 | [09-2D_Arrays](./09-2D_Arrays) | 8 | 8 | 4 | 6 | 2 | 0 | ✅ Done |
 | [10-Recursion_Basics](./10-Recursion_Basics) | 8 | 8 | 2 | 6 | 1 | 1 | ✅ Done |
-| [11-Advanced-Backtracking-Techniques](./11-Advanced-Backtracking-Techniques) | 6 | 0 | 0 | 0 | 0 | 0 | ⚪ Not Started |
+| [11-Advanced-Backtracking-Techniques](./11-Advanced-Backtracking-Techniques) | 6 | 2 | 2 | 0 | 2 | 0 | 🟡 In Progress |
 | [13-Linked-List](./13-Linked-List) | 13 | 0 | 0 | 0 | 0 | 0 | ⚪ Not Started |
 | [14-Stack](./14-Stack) | 13 | 0 | 0 | 0 | 0 | 0 | ⚪ Not Started |
 | [15-Queue](./15-Queue) | 5 | 0 | 0 | 0 | 0 | 0 | ⚪ Not Started |
