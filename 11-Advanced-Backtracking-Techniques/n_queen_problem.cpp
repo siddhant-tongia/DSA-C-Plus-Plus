@@ -1,3 +1,13 @@
+/*
+ * Problem: N-Queens (LeetCode #51)
+ * Description: Given an integer n, place n queens on an n x n chessboard such that no two
+ * queens attack each other (no two queens share the same row, column, or diagonal).
+ * Return all distinct valid board configurations.
+ * Example:
+ * Input: n = 4
+ * Output: [[".Q..", "...Q", "Q...", "..Q."], ["..Q.", "Q...", "...Q", ".Q.."]]
+ * Explanation: There exist two distinct valid solutions to the 4-queens puzzle.
+ */
 #include<iostream>
 #include<vector>
 using namespace std;
