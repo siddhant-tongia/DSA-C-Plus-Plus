@@ -1,3 +1,12 @@
+/*
+ * Problem: Knight's Tour
+ * Description: Given an n x n chessboard with a knight starting at (0, 0), find a sequence
+ * of moves such that the knight visits every square on the board exactly once using backtracking.
+ * Example:
+ * Input: n = 5, start = (0, 0)
+ * Output: A 5x5 grid with move numbers 0 to 24 representing a valid tour
+ * Explanation: Each cell (r, c) contains the step index at which the knight visits it via valid L-shaped moves.
+ */
 #include<iostream>
 #include<vector>
 using namespace std;
