@@ -1,3 +1,13 @@
+/*
+ * Problem: Sudoku Solver (LeetCode #37)
+ * Description: Given a partially filled 9x9 Sudoku board where empty cells are denoted by '.',
+ * fill the empty cells using backtracking so that each row, column, and 3x3 sub-box contains
+ * the digits 1-9 without repetition.
+ * Example:
+ * Input: 9x9 board with '.' representing empty cells
+ * Output: Completed 9x9 valid Sudoku board
+ * Explanation: Every row, column, and 3x3 subgrid contains all digits from '1' to '9' exactly once.
+ */
 #include<iostream>
 #include<vector>
 using namespace std;
