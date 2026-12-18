@@ -1,3 +1,12 @@
+/*
+ * Problem: Palindrome Partitioning (LeetCode #131)
+ * Description: Given a string s, partition s such that every substring of the partition
+ * is a palindrome. Return all possible palindrome partitioning combinations of s using backtracking.
+ * Example:
+ * Input: s = "aab"
+ * Output: [["a", "a", "b"], ["aa", "b"]]
+ * Explanation: Every substring in both partitions is a palindrome.
+ */
 #include<iostream>
 #include<vector>
 #include<string>
