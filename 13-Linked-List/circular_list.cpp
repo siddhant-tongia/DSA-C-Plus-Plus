@@ -1,3 +1,12 @@
+/*
+ * Problem: Circular Linked List Implementation
+ * Description: Design and implement a circular singly linked list supporting insertion at head
+ * and tail, deletion at head and tail, and traversal/printing where the tail points back to head.
+ * Example:
+ * Input: InsertAtHead(1,2,3), InsertAtTail(2,3), DeleteAtHead(), DeleteAtTail(), print()
+ * Output: 2->1->2->2
+ * Explanation: After insertions and deletions, the list holds 2 -> 1 -> 2 and loops back to head (2).
+ */
 #include<iostream>
 using namespace std;
 
