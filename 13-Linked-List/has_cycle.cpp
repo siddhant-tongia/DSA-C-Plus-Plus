@@ -1,3 +1,12 @@
+/*
+ * Problem: Linked List Cycle (LeetCode #141)
+ * Description: Given the head of a linked list, determine if the linked list contains a cycle
+ * using Floyd's Cycle Detection (slow and fast pointers). Return true if a cycle exists, else false.
+ * Example:
+ * Input: head = [3, 2, 0, -4], tail connects to node index 1 (value 2)
+ * Output: true
+ * Explanation: The fast pointer (2 steps) eventually catches up to the slow pointer (1 step) inside the cycle.
+ */
 #include <iostream>
 using namespace std;
 struct ListNode {
