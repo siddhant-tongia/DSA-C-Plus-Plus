@@ -1,3 +1,12 @@
+/*
+ * Problem: Singly Linked List Implementation
+ * Description: Design and implement a singly linked list supporting push_front, push_back,
+ * pop_front, pop_back, insert at a given position, and list traversal/printing.
+ * Example:
+ * Input: push_front(10,20), push_back(30,40), insert(99,2), pop_front(), pop_back()
+ * Output: 10,99,30,
+ * Explanation: After building [20, 10, 99, 30, 40] and popping both ends, [10, 99, 30] remains.
+ */
 #include<iostream>
 #include<vector>
 using namespace std;
