@@ -1,3 +1,12 @@
+/*
+ * Problem: Doubly Linked List Implementation
+ * Description: Design and implement a doubly linked list where each node maintains both next
+ * and prev pointers, supporting push_front, push_back, pop_front, pop_back, and printing.
+ * Example:
+ * Input: push_front(1,2,3), push_back(2,3), pop_front(), pop_back(), print()
+ * Output: 2  <=>  1  <=>  2  <=>  NULL
+ * Explanation: Removing the front (3) and back (3) from [3, 2, 1, 2, 3] leaves [2, 1, 2].
+ */
 #include<iostream>
 using namespace std;
 
