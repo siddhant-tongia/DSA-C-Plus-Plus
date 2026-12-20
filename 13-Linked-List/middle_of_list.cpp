@@ -1,3 +1,12 @@
+/*
+ * Problem: Middle of the Linked List (LeetCode #876)
+ * Description: Given the head of a singly linked list, return the middle node using the slow
+ * and fast pointer (Tortoise and Hare) approach. If there are two middle nodes, return the second one.
+ * Example:
+ * Input: head = [1, 2, 3, 4, 5]
+ * Output: 3
+ * Explanation: When fast reaches the end of the list, slow is positioned at node 3 (the middle).
+ */
 #include <iostream>
 using namespace std;
 struct ListNode {
