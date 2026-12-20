@@ -1,3 +1,12 @@
+/*
+ * Problem: Linked List Cycle II (LeetCode #142)
+ * Description: Given the head of a linked list, return the node where the cycle begins using
+ * Floyd's two-phase Tortoise and Hare algorithm. If there is no cycle, return NULL.
+ * Example:
+ * Input: head = [3, 2, 0, -4], tail connects to node index 1 (value 2)
+ * Output: 2
+ * Explanation: After slow and fast meet, resetting slow to head and advancing both by 1 meets at node 2.
+ */
 #include <iostream>
 using namespace std;
 struct ListNode {
