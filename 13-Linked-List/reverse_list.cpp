@@ -1,3 +1,12 @@
+/*
+ * Problem: Reverse Linked List (LeetCode #206)
+ * Description: Given the head of a singly linked list, reverse the list iteratively in-place
+ * using three pointers (prev, curr, next) and return the new head.
+ * Example:
+ * Input: head = [1, 2, 3, 4, 5]
+ * Output: 5 4 3 2 1
+ * Explanation: Each node's next pointer is redirected to its previous node in a single pass.
+ */
 #include <iostream>
 
 using namespace std;
