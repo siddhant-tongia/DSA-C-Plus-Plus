@@ -1,3 +1,12 @@
+/*
+ * Problem: Merge Two Sorted Lists (LeetCode #21)
+ * Description: Given the heads of two sorted linked lists h1 and h2, merge them into one sorted
+ * linked list by recursively splicing together the existing nodes in ascending order.
+ * Example:
+ * Input: h1 = [1, 2, 4], h2 = [1, 3, 4]
+ * Output: 1 1 2 3 4 4
+ * Explanation: At each recursive step, the smaller head node is selected and linked to the merged remainder.
+ */
 #include <iostream>
 using namespace std;
 
