@@ -1,3 +1,12 @@
+/*
+ * Problem: Swap Nodes in Pairs (LeetCode #24)
+ * Description: Given a linked list, swap every two adjacent nodes iteratively in-place by
+ * rewiring node pointers (without modifying node values) and return the new head.
+ * Example:
+ * Input: head = [1, 2, 3, 4]
+ * Output: 2 1 4 3
+ * Explanation: Adjacent pairs (1, 2) and (3, 4) are swapped by updating prev, first, second, and third pointers.
+ */
 #include <iostream>
 using namespace std;
 
